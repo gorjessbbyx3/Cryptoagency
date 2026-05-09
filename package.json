@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "kill-port": "^2.0.1"
+  },
+  "dependencies": {
+    "@replit/connectors-sdk": "^0.3.0",
+    "ethers": "^6.16.0"
+  }
+}
